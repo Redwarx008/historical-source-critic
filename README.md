@@ -30,7 +30,9 @@ git clone https://github.com/Redwarx008/historical-source-critic.git ~/.codex/sk
 
 **Claude 应用（claude.ai / 桌面版）**：把本仓库打包成 zip，在设置的 Skills 里上传。
 
-装好后不需要特别调用。问到史料可信度、历史说法真伪、概念用得对不对时，代理会自动使用。
+装好后不需要特别调用，查找、整理、引用史料时代理会自动使用。普通查资料只守基本纪律（不编造出处、标明转引、指出矛盾、说明史料性质），遇到关键或有争议的说法才进入完整评分。
+
+想让代理每次查史料都稳定启用，可以在全局指令（Claude Code 的 `~/.claude/CLAUDE.md`、Codex 的 `~/.codex/AGENTS.md`）里加一句："查找、整理或引用历史史料时，使用 historical-source-critic skill。"
 
 ## 评分脚本
 
