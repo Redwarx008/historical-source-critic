@@ -41,3 +41,7 @@ python scripts/score.py ratings.json
 ```
 
 输入格式见脚本开头注释。Windows 下如遇编码问题，先设置环境变量 `PYTHONUTF8=1`。
+
+## 许可证
+
+[MIT](LICENSE)
